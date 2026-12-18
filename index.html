@@ -34,13 +34,14 @@
   body {
     background: var(--paper);
     color: var(--ink);
-    font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font: 19px/1.55 "Sinapsis", cursive;
+    font-feature-settings: "calt" 1, "liga" 1, "kern" 1;
   }
   .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
   header.top {
     display: flex; justify-content: space-between; align-items: center;
     padding: 20px 0; border-bottom: 1px solid var(--line);
-    font-size: 14px; color: var(--muted);
+    font-size: 16px; color: var(--muted);
   }
   header.top a { color: var(--muted); text-decoration: none; }
   header.top a:hover { color: var(--ink); }
@@ -69,12 +70,12 @@
   .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(31,79,209,.32); }
   .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
   .btn svg { width: 22px; height: 22px; }
-  .meta { font-size: 14px; color: var(--muted); line-height: 1.5; }
+  .meta { font-size: 16px; color: var(--muted); line-height: 1.5; }
   .meta strong { color: var(--ink); font-weight: 600; }
 
   section { padding: 48px 0; border-top: 1px solid var(--line); }
   section h2 {
-    font-size: 13px; letter-spacing: .12em; text-transform: uppercase;
+    font-size: 16px; letter-spacing: .1em; text-transform: uppercase;
     color: var(--muted); font-weight: 600; margin: 0 0 24px;
   }
 
@@ -88,7 +89,7 @@
     gap: 40px;
   }
   .tb-label {
-    font-family: system-ui, sans-serif; font-size: 12px; letter-spacing: .06em;
+    font-family: "Sinapsis", cursive; font-size: 15px; letter-spacing: .06em;
     color: var(--muted); margin: 0 0 14px;
   }
   .tb-text {
@@ -110,8 +111,8 @@
 
   .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
   .step { background: #fffdf8; border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
-  .step b { display: block; font-size: 15px; margin-bottom: 6px; }
-  .step p { margin: 0; font-size: 15px; color: #45433e; }
+  .step b { display: block; font-size: 18px; margin-bottom: 6px; }
+  .step p { margin: 0; font-size: 17px; color: #45433e; }
   .step .n { font-family: "Sinapsis", cursive; font-size: 40px; line-height: 1; color: var(--accent); }
 
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
@@ -121,12 +122,12 @@
 
   .langs {
     margin: 0;
-    font-size: 15px;
+    font-size: 17px;
     line-height: 1.7;
     color: #45433e;
   }
 
-  footer { padding: 32px 0 48px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+  footer { padding: 32px 0 48px; border-top: 1px solid var(--line); font-size: 16px; color: var(--muted); }
   .calt-test { margin-bottom: 20px; font-feature-settings: "calt" 1, "liga" 1, "kern" 1; }
   .calt-off { font-feature-settings: "calt" 0, "liga" 1, "kern" 1; }
   .about { font-family: "Sinapsis", cursive; font-size: 21px; line-height: 1.5; font-feature-settings: "calt" 1, "liga" 1, "kern" 1; }
@@ -153,7 +154,7 @@
     </div>
 
     <section class="specimen" aria-label="Muestra tipográfica">
-      <h2 style="font-family: system-ui, sans-serif">Muestra</h2>
+      <h2>Muestra</h2>
       <p class="big">Arquitectura dibujada a mano alzada</p>
       <p class="tb-label">Subrayado U+0332 · calt activado</p>
       <p class="tb-text calt-test">Proyecto de a̲r̲q̲u̲i̲t̲e̲c̲t̲u̲r̲a̲ trazado en el t̲a̲l̲l̲e̲r̲ con letras e̲n̲l̲a̲z̲a̲d̲a̲s̲</p>

@@ -50,7 +50,7 @@ flowchart TD
 * **Vertical Metrics Automation:** Running [`scripts/AjustarMetricasVerticales.py`](../scripts/AjustarMetricasVerticales.py) to configure Typo, Win, and Hhea metrics conforming to Google Fonts / Type Network specifications.
 
 ### Step 7: OpenType Feature Engineering & Script Generation
-* **Contextual Alternates (`calt`):** Scripting automated contextual substitution lookup tables to rotate alternate glyph variants dynamically across running text, preventing adjacent duplicate glyph collision and reproducing organic handwriting rhythm.
+* **Contextual Alternates (`calt`):** Scripting automated contextual substitution lookup tables to rotate alternate glyph variants dynamically across running text, preventing adjacent duplicate glyph collision and reproducing organic handwriting rhythm, as well as `lookup underline_ancho` for continuous contextual handwritten underlines (`lowlinecomb` / `U+0332` across width classes `@ul_angostas`, `@ul_anchas`, `@ul_xanchas`, and `space`).
 * **Stylistic Sets (`ss01`, `ss02`):** Providing single-story forms (`ss01`) and terminal flourishes (`ss02`).
 * **Small Capitals (`smcp`, `c2sc`):** True small capital substitutions from lowercase and uppercase.
 * **Standard & Discretionary Ligatures (`liga` / `dlig`):** Multi-glyph substitution syntax for cursive architectural letter pairs.
@@ -68,7 +68,7 @@ Compiled binaries are generated into their dedicated directories:
 * **Desktop TrueType (.ttf):** `builds/ttf/SinapsisFH-Regular.ttf`, `builds/ttf/SinapsisFH-Bold.ttf`
 * **Web Open Font Format (.woff):** `builds/woff/proof/SinapsisFH-Regular.woff`, `builds/woff/proof/SinapsisFH-Bold.woff`
 * **Web Open Font Format 2 (.woff2):** `builds/woff2/SinapsisFH-Regular.woff2`, `builds/woff2/SinapsisFH-Bold.woff2`
-* **Official Distribution Archives:** `builds/release/Sinapsis-FH_v1.0.4.zip`
+* **Official Distribution Archives:** `builds/release/Sinapsis-FH_v1.0.5.zip`
 
 ### Export Configuration Guidelines:
 1. **Remove Overlaps:** Enable during export to produce clean composite contours.
@@ -107,6 +107,6 @@ To prepare a production-grade Open Access distribution package:
 4. Update `CHANGELOG.md` with semantic release notes.
 5. Create an annotated Git tag:
    ```bash
-   git tag -a v1.0.4 -m "Release v1.0.4"
+   git tag -a v1.0.5 -m "Release v1.0.5"
    git push origin main --tags
    ```

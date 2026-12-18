@@ -12,9 +12,9 @@ Sinapsis is designed and released as a two-weight typeface family: **Regular** (
 | :--- | :--- | :--- |
 | **Family Name (ID 1)** | `Sinapsis-FH` | `Sinapsis-FH Bold` |
 | **Subfamily Name (ID 2)** | `Regular` | `Regular` |
-| **Unique Font Identifier (ID 3)** | `1.004;BLTY;SinapsisFH-Regular` | `1.004;BLTY;SinapsisFH-Bold` |
+| **Unique Font Identifier (ID 3)** | `1.005;BLTY;SinapsisFH-Regular` | `1.005;BLTY;SinapsisFH-Bold` |
 | **Full Font Name (ID 4)** | `Sinapsis-FH Regular` | `Sinapsis-FH Bold` |
-| **Version String (ID 5)** | `Version 1.004` | `Version 1.004` |
+| **Version String (ID 5)** | `Version 1.005` | `Version 1.005` |
 | **PostScript Name (ID 6)** | `SinapsisFH-Regular` | `SinapsisFH-Bold` |
 | **Typographic Family Name (ID 16)** | `Sinapsis-FH` | `Sinapsis-FH` |
 | **Typographic Subfamily Name (ID 17)** | `Regular` | `Bold` |
@@ -23,7 +23,7 @@ Sinapsis is designed and released as a two-weight typeface family: **Regular** (
 
 ## 2. Weight Encoding & OS/2 Table Values
 
-`OS/2` and vertical metric values for the `v1.0.4` builds:
+`OS/2` and vertical metric values for the `v1.0.5` builds:
 
 | Parameter | Setting | Description |
 | :--- | :--- | :--- |
@@ -53,4 +53,4 @@ PostScript names do not exceed 29 characters, contain no spaces or special chara
 | **Desktop TrueType** | `builds/ttf/` | `SinapsisFH-Regular.ttf`, `SinapsisFH-Bold.ttf` | `SinapsisFH-Regular`, `SinapsisFH-Bold` |
 | **Webfont WOFF** | `builds/woff/proof/` | `SinapsisFH-Regular.woff`, `SinapsisFH-Bold.woff` | `SinapsisFH-Regular`, `SinapsisFH-Bold` |
 | **Webfont WOFF2** | `builds/woff2/` | `SinapsisFH-Regular.woff2`, `SinapsisFH-Bold.woff2` | `SinapsisFH-Regular`, `SinapsisFH-Bold` |
-| **Release Archive** | `builds/release/` | `Sinapsis-FH_v1.0.4.zip` | — |
+| **Release Archive** | `builds/release/` | `Sinapsis-FH_v1.0.5.zip` | — |

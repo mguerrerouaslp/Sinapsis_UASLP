@@ -69,7 +69,7 @@ Sinapsis is engineered as a two-weight typeface family: **Regular** (`Sinapsis-F
 | **Typographic Subfamily Name (ID 17)** | `Regular` | `Bold` |
 | **Full Font Name (ID 4)** | `Sinapsis-FH Regular` | `Sinapsis-FH Bold` |
 | **PostScript Name (ID 6)** | `SinapsisFH-Regular` | `SinapsisFH-Bold` |
-| **Version (ID 5)** | `Version 1.004` | `Version 1.004` |
+| **Version (ID 5)** | `Version 1.005` | `Version 1.005` |
 | **Weight Class (`usWeightClass`)** | `400` (Regular) | `700` (Bold) |
 | **Width Class (`usWidthClass`)** | `5` (Medium) | `5` (Medium) |
 | **Target Distribution Formats** | Desktop (`.otf`, `.ttf`), Web (`.woff`, `.woff2`) | Desktop (`.otf`, `.ttf`), Web (`.woff`, `.woff2`) |
@@ -88,7 +88,7 @@ Sinapsis is engineered as a two-weight typeface family: **Regular** (`Sinapsis-F
   * `hheaAscender`: 935 | `hheaDescender`: -355 | `hheaLineGap`: 0
   * `Use Typo Metrics` enabled (`fsSelection` bit 7).
 * **OpenType Features (GSUB/GPOS):**
-  * `calt` — *Contextual Alternates (dynamic letterform alternation to reproduce genuine handwriting rhythm)*
+  * `calt` — *Contextual Alternates (dynamic letterform alternation to reproduce genuine handwriting rhythm, plus contextual handwritten underline via `lowlinecomb` / `U+0332` and `lookup underline_ancho` adapting continuously to glyph widths and spaces)*
   * `ss01` — *Stylistic Set 1 (alternate lowercase glyphs: a, n, o, s, y, ampersand, ligatures)*
   * `ss02` — *Stylistic Set 2 (terminal variants for uppercase and lowercase forms: E, K, T, a, s)*
   * `liga` — *Standard Ligatures (fi, fl)*

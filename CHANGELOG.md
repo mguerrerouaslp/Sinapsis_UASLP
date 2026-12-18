@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
+## [1.0.5] - 2026-12-17
+### Added
+- **Contextual Handwritten Underline (`lowlinecomb` / `U+0332`):**
+  - Added organic combining low-line glyphs (`lowlinecomb`, `lowlinecomb.narrow`, `lowlinecomb.space`, `lowlinecomb.wide`, `lowlinecomb.xwide`) across both **Regular** and **Bold** masters (`Bold` scaled +20% vertically for weight parity).
+  - Implemented `lookup underline_ancho` in `calt` with width-based classes (`@ul_angostas`, `@ul_anchas`, `@ul_xanchas`) and `space` handling so the underline adapts continuously to glyph widths without gaps.
+
+---
+
 ## [1.0.4] - 2026-12-03
 ### Added
 - **Bold Style (`Sinapsis-FH Bold` / `SinapsisFH-Bold`):**

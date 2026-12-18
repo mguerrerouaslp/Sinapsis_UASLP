@@ -25,7 +25,7 @@ The typeface bridges structural architectural intent and functional typographic 
 
 * **Architectural Fidelity in Two Weights:** Available in **Regular** and **Bold**, capturing the direct stroke weight, ductus, and cadence of the original drafting pen notes with added emphasis for display and architectural headings.
 * **Dynamic Architectural Ductus:** Distinctive corner junctions and terminal angles that evoke technical drawing pens, drafting markers, and freehand construction notes.
-* **Contextual Handwriting Engine (`calt`):** A sophisticated OpenType alternation routine that dynamically rotates letter variations (`a`, `n`, `o`, `s`, `y`, `&`), preserving the natural, non-mechanical rhythm of human handwriting.
+* **Contextual Handwriting Engine (`calt`):** A sophisticated OpenType alternation routine that dynamically rotates letter variations (`a`, `n`, `o`, `s`, `y`, `&`), preserving the natural, non-mechanical rhythm of human handwriting, alongside a contextual handwritten underline system (`lowlinecomb` / `U+0332`, `lookup underline_ancho`) that adapts continuously to narrow, normal, wide, extra-wide glyphs, and spaces without gaps.
 * **Stylistic Sets (`ss01`, `ss02`):** Stylistic alternatives providing single-story and terminal flourishing glyph variants.
 * **Metric Discipline:** Systematic optical adjustments across the x-height, ascenders, descenders, and cap height to guarantee legibility across technical drawings, body copy, and environmental signage.
 * **Standardized Vertical Metrics:** Normalized to Google Fonts and Type Network technical specifications (`typoAscender` = 935, `typoDescender` = -355, `winAscent` = 1060, `winDescent` = 358) with `Use Typo Metrics` enabled for cross-platform alignment parity.

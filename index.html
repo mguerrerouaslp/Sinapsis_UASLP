@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="format-detection" content="telephone=no, date=no, email=no, address=no">
 <title>Sinapsis — Tipografía de acceso abierto · Facultad del Hábitat, UASLP</title>
 <meta name="description" content="Descarga gratuita de Sinapsis, tipografía de acceso abierto basada en la caligrafía arquitectónica de Juan Fernando Cárdenas Guillén. Licencia SIL OFL 1.1.">
 <style>
@@ -119,8 +118,6 @@
   @media (max-width: 720px) { .two { grid-template-columns: 1fr; } }
   .two p { margin: 0 0 12px; }
   a { color: var(--accent); }
-  a, u, ins { text-decoration-thickness: from-font; text-underline-position: from-font; text-underline-offset: auto; text-decoration-skip-ink: auto;  }
-  .tb-text, .tester { text-decoration: underline; text-decoration-thickness: from-font; text-underline-position: from-font; text-underline-offset: auto; text-decoration-skip-ink: auto; }
 
   .langs {
     margin: 0;
@@ -130,9 +127,6 @@
   }
 
   footer { padding: 32px 0 48px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
-  .calt-test { text-decoration: none; margin-bottom: 20px; font-feature-settings: "calt" 1, "liga" 1, "kern" 1; }
-  .calt-test u { text-decoration: underline; text-decoration-thickness: from-font; text-underline-position: from-font; text-decoration-skip-ink: auto; }
-  .calt-off { font-feature-settings: "calt" 0, "liga" 1, "kern" 1; }
 </style>
 </head>
 <body>
@@ -158,10 +152,6 @@
     <section class="specimen" aria-label="Muestra tipográfica">
       <h2 style="font-family: system-ui, sans-serif">Muestra</h2>
       <p class="big">Arquitectura dibujada a mano alzada</p>
-      <p class="tb-label">Subrayado · calt activado</p>
-      <p class="tb-text calt-test">Proyecto de <u>arquitectura</u> trazado en el <u>taller</u> con letras <u>enlazadas</u></p>
-      <p class="tb-label">Subrayado · calt desactivado</p>
-      <p class="tb-text calt-test calt-off">Proyecto de <u>arquitectura</u> trazado en el <u>taller</u> con letras <u>enlazadas</u></p>
       <p class="big" style="font-weight: 700">Sinapsis-FH Bold · Regular &amp; Bold</p>
       <p class="chars">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ<br>abcdefghijklmnñopqrstuvwxyz<br>0123456789 &amp; ¿? ¡! fi fl</p>
       <div class="textblock">
@@ -174,7 +164,7 @@
           <p class="tb-text tb-bold" lang="pt">Coibido Acanhadozito Armários Afixados Descurem Aborregava Cântara Degolámo Roei Assinalo Amichelarmo Doire Lo Pelo Vs Alousavas Loa Caí Rebava Abertiços Toma Sós Alguergavam Hão Cê Tiara Br Petear Alanceá Acarneiras Pavese Abalsavas Acurralásseis Fava Aforquilháreis Camisinhas Tê Gemicar Mós Grã Alá Sagum Agongoraremos Acuam Ginge Uniu Oestes Cotões Humo Alindas Paz Tom Au Devi Coce Bau Ou Peina Go Descerro Dão Ta Tê Apalmaram Pená Da Cardearmo Antegozamo Podou Cinze Dás Perua Caibrado Mútuas Ri Gio Canharão Oferte Sabás Deliciai Baça Afectadíssima Meu Puna Ciciar Cifoses Dez Geie Migá Léu</p>
         </div>
       </div>
-      <input spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off" class="tester" type="text" value="Escribe aquí para probarla" aria-label="Escribe un texto para probar la tipografía">
+      <input class="tester" type="text" value="Escribe aquí para probarla" aria-label="Escribe un texto para probar la tipografía">
     </section>
 
     <section>
@@ -192,7 +182,7 @@
       <div class="two">
         <div>
           <p>Sinapsis se creó para el Taller de Arquitectura Sinapsis de la Facultad del Hábitat, Universidad Autónoma de San Luis Potosí. Traslada el gesto, el ritmo y el trazo de los cuadernos del Arq. Cárdenas Guillén a una fuente digital, con alternativas contextuales que reproducen la variación natural de la escritura.</p>
-          <p>Incluye ligaduras, versalitas, juegos estilísticos, fracciones y soporte para 126 idiomas de escritura latina (incluyendo formas localizadas para catalán y turco).</p>
+          <p>Incluye pesos Regular y Bold, ligaduras, versalitas, juegos estilísticos, fracciones, subrayado manuscrito contextual (<code>U+0332</code>) y soporte para 126 idiomas de escritura latina (incluyendo formas localizadas para catalán y turco).</p>
         </div>
         <div>
           <p><strong>Licencia:</strong> <a href="https://github.com/mguerrerouaslp/Sinapsis_UASLP/blob/main/LICENSE.txt">SIL Open Font License 1.1</a>. Puedes usarla, compartirla y modificarla sin costo; las versiones derivadas deben mantener la misma licencia y no usar el nombre «Sinapsis».</p>

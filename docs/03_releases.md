@@ -12,6 +12,17 @@ Sinapsis is developed as a **two-weight typeface family: Regular and Bold**. The
 
 ## Release History
 
+### [v1.0.5] - 2026-12-17 (Contextual Handwritten Underline Release)
+**Status:** Completed Production Release  
+**Focus:** Organic contextual handwritten underline (`lowlinecomb` / `U+0332`) across Regular and Bold masters.
+
+#### Key Engineering Deliverables:
+- **Contextual Handwritten Underline (`lowlinecomb` / `U+0332`):** Added organic combining low-line glyphs (`lowlinecomb`, `lowlinecomb.narrow`, `lowlinecomb.space`, `lowlinecomb.wide`, `lowlinecomb.xwide`) across both **Regular** and **Bold** masters (`Bold` scaled +20% vertically for optical weight parity).
+- **Width-Adaptive OpenType Lookup (`underline_ancho` in `calt`):** Implemented width-based glyph classes (`@ul_angostas`, `@ul_anchas`, `@ul_xanchas`) and `space` handling so underlines flow continuously beneath words and spaces without gaps.
+- **Multi-Format Builds & Distribution Archive (`Version 1.005`):** Recompiled `SinapsisFH-Regular` and `SinapsisFH-Bold` (`OTF`, `TTF`, `WOFF`, `WOFF2`) and packaged `builds/release/Sinapsis-FH_v1.0.5.zip`.
+
+---
+
 ### [v1.0.4] - 2026-12-03 (Bold Weight & Kerning Release)
 **Status:** Completed Production Release  
 **Focus:** New **Bold** style (`Sinapsis-FH Bold`), kerning refinements across the family, and full documentation update.

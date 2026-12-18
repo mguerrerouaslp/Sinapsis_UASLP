@@ -131,7 +131,7 @@
   .calt-test { margin-bottom: 20px; font-feature-settings: "calt" 1, "liga" 1, "kern" 1; }
   .calt-off { font-feature-settings: "calt" 0, "liga" 1, "kern" 1; }
   .about { font-family: "Sinapsis", cursive; font-size: 21px; line-height: 1.5; font-feature-settings: "calt" 1, "liga" 1, "kern" 1; }
-  a.ul-font { text-decoration: none; }
+  .ul-font { text-decoration: none; }
 </style>
 </head>
 <body>
@@ -158,9 +158,9 @@
       <h2>Muestra</h2>
       <p class="big">Arquitectura dibujada a mano alzada</p>
       <p class="tb-label">Subrayado U+0332 · calt activado</p>
-      <p class="tb-text calt-test">Proyecto de a̲r̲q̲u̲i̲t̲e̲c̲t̲u̲r̲a̲ trazado en el t̲a̲l̲l̲e̲r̲ con letras e̲n̲l̲a̲z̲a̲d̲a̲s̲</p>
+      <p class="tb-text calt-test">Proyecto de <span class="ul-font">arquitectura</span> trazado en el <span class="ul-font">taller</span> con letras <span class="ul-font">enlazadas</span></p>
       <p class="tb-label">Subrayado U+0332 · calt desactivado</p>
-      <p class="tb-text calt-test calt-off">Proyecto de a̲r̲q̲u̲i̲t̲e̲c̲t̲u̲r̲a̲ trazado en el t̲a̲l̲l̲e̲r̲ con letras e̲n̲l̲a̲z̲a̲d̲a̲s̲</p>
+      <p class="tb-text calt-test calt-off">Proyecto de <span class="ul-font">arquitectura</span> trazado en el <span class="ul-font">taller</span> con letras <span class="ul-font">enlazadas</span></p>
       <p class="big" style="font-weight: 700">Sinapsis-FH Bold · Regular &amp; Bold</p>
       <p class="chars">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ<br>abcdefghijklmnñopqrstuvwxyz<br>0123456789 &amp; ¿? ¡! fi fl</p>
       <div class="textblock">
@@ -194,7 +194,7 @@
           <p>Incluye pesos Regular y Bold, ligaduras, versalitas, juegos estilísticos, fracciones, subrayado manuscrito contextual (<code>U+0332</code>) y soporte para 126 idiomas de escritura latina (incluyendo formas localizadas para catalán y turco).</p>
         </div>
         <div>
-          <p><strong>Licencia:</strong> <a class="ul-font" href="https://github.com/mguerrerouaslp/Sinapsis_UASLP/blob/main/LICENSE.txt" aria-label="SIL Open Font License 1.1">S̲I̲L̲ ̲O̲p̲e̲n̲ ̲F̲o̲n̲t̲ ̲L̲i̲c̲e̲n̲s̲e̲ ̲1̲.̲1̲</a>. Puedes usarla, compartirla y modificarla sin costo; las versiones derivadas deben mantener la misma licencia y no usar el nombre «Sinapsis».</p>
+          <p><strong>Licencia:</strong> <a class="ul-font" href="https://github.com/mguerrerouaslp/Sinapsis_UASLP/blob/main/LICENSE.txt">SIL Open Font License 1.1</a>. Puedes usarla, compartirla y modificarla sin costo; las versiones derivadas deben mantener la misma licencia y no usar el nombre «Sinapsis».</p>
           <p><strong>Créditos:</strong> Juan Fernando Cárdenas Guillén (caligrafía original) · Manuel Guerrero Salinas, Bluetypo (diseño tipográfico y producción) · Taller de Arquitectura Sinapsis, Facultad del Hábitat, UASLP.</p>
         </div>
       </div>
@@ -209,6 +209,16 @@
       ¿Diseñas o programas? Los scripts de ingeniería, los reportes de calidad, los escaneos originales, la documentación y el historial de versiones están en el <a href="https://github.com/mguerrerouaslp/Sinapsis_UASLP">repositorio de GitHub</a>.
     </footer>
   </div>
+
+<script>
+  // Subrayado manuscrito de Sinapsis: añade U+0332 después de cada carácter
+  // en los elementos con class="ul-font". La fuente (calt) elige el ancho de cada tramo.
+  document.querySelectorAll(".ul-font").forEach(function (el) {
+    var txt = el.textContent;
+    el.setAttribute("aria-label", txt); // los lectores de pantalla leen el texto limpio
+    el.textContent = Array.from(txt).map(function (c) { return c + "\u0332"; }).join("");
+  });
+</script>
 
 <script>
   // Busca automáticamente el último release y apunta el botón al .zip

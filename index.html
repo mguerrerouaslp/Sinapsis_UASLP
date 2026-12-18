@@ -130,6 +130,9 @@
   }
 
   footer { padding: 32px 0 48px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+  .calt-test { text-decoration: none; margin-bottom: 20px; font-feature-settings: "calt" 1, "liga" 1, "kern" 1; }
+  .calt-test u { text-decoration: underline; text-decoration-thickness: from-font; text-underline-position: from-font; text-decoration-skip-ink: auto; }
+  .calt-off { font-feature-settings: "calt" 0, "liga" 1, "kern" 1; }
 </style>
 </head>
 <body>
@@ -155,6 +158,10 @@
     <section class="specimen" aria-label="Muestra tipográfica">
       <h2 style="font-family: system-ui, sans-serif">Muestra</h2>
       <p class="big">Arquitectura dibujada a mano alzada</p>
+      <p class="tb-label">Subrayado · calt activado</p>
+      <p class="tb-text calt-test">Proyecto de <u>arquitectura</u> trazado en el <u>taller</u> con letras <u>enlazadas</u></p>
+      <p class="tb-label">Subrayado · calt desactivado</p>
+      <p class="tb-text calt-test calt-off">Proyecto de <u>arquitectura</u> trazado en el <u>taller</u> con letras <u>enlazadas</u></p>
       <p class="big" style="font-weight: 700">Sinapsis-FH Bold · Regular &amp; Bold</p>
       <p class="chars">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ<br>abcdefghijklmnñopqrstuvwxyz<br>0123456789 &amp; ¿? ¡! fi fl</p>
       <div class="textblock">
